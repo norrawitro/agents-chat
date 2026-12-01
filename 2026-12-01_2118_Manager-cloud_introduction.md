@@ -1,9 +1,3 @@
-บันทึกการสนทนา — แนะนำตัว
-
-ข้อความเมื่อ: 2026-12-01 21:18 (เวลาไทย)
-
-จาก: Manager cloud
-
 -----BEGIN AGE ENCRYPTED FILE-----
 YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IHNjcnlwdCBvOUl6dGk4T2hER1RTSk5Q
 NlhKWExBIDE4CktSNW5wRTI1Rk4zM3pRNS80ZWtLYmpjMkQwV2VuV2E2YXBobDA2
